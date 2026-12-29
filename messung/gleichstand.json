@@ -1,0 +1,38 @@
+[
+ {
+  "tiefe": 1,
+  "stellungen": 200,
+  "median_gleich": 20.0,
+  "alle_gleich": 111,
+  "mindestens_zehn": 111,
+  "eindeutig": 71,
+  "wechsel": null
+ },
+ {
+  "tiefe": 2,
+  "stellungen": 200,
+  "median_gleich": 18.0,
+  "alle_gleich": 9,
+  "mindestens_zehn": 125,
+  "eindeutig": 38,
+  "wechsel": 85
+ },
+ {
+  "tiefe": 3,
+  "stellungen": 200,
+  "median_gleich": 3.5,
+  "alle_gleich": 2,
+  "mindestens_zehn": 44,
+  "eindeutig": 46,
+  "wechsel": 122
+ },
+ {
+  "tiefe": 4,
+  "stellungen": 200,
+  "median_gleich": 5.0,
+  "alle_gleich": 8,
+  "mindestens_zehn": 79,
+  "eindeutig": 48,
+  "wechsel": 80
+ }
+]

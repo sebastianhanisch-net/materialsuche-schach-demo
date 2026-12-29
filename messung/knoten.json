@@ -1,0 +1,27 @@
+[
+ {
+  "tiefe": 1,
+  "alpha_beta": 344,
+  "minimax": 344
+ },
+ {
+  "tiefe": 2,
+  "alpha_beta": 2164,
+  "minimax": 11586
+ },
+ {
+  "tiefe": 3,
+  "alpha_beta": 32878,
+  "minimax": 389008
+ },
+ {
+  "tiefe": 4,
+  "alpha_beta": 196189,
+  "minimax": 14347348
+ },
+ {
+  "tiefe": 5,
+  "alpha_beta": 5863743,
+  "minimax": null
+ }
+]
