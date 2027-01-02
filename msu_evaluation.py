@@ -34,8 +34,12 @@ def verdikt(zuege: list[tuple], tiefe: int, namen: list[str]) -> tuple[str, str]
             return "success", f"Sie sieht das Matt: {liste} {verb} in {dauer} matt. Ein Matt ist mehr wert als jedes Material."
         return "error", f"Jeder Zug führt ins Matt ({wert_text(wert)}). Die Engine sieht es kommen, kann es aber nicht verhindern."
     if k == n and n > 1:
-        return "warning", (f"Sie hat keine Meinung: Alle {n} Züge haben bei Tiefe {tiefe} denselben Wert ({wert_text(wert)}). "
-                           "Gespielt wird der, den sie zuerst angesehen hat – ein Zufall der Reihenfolge, kein Plan.")
+        if tiefe == 1:
+            wahl = "Gespielt wird der, den sie zuerst angesehen hat, also der erste erzeugte – ein Zufall der Reihenfolge, kein Plan."
+        else:
+            wahl = (f"Gespielt wird der, den sie zuerst angesehen hat: der beste aus Tiefe {tiefe - 1}. "
+                    f"Bei Tiefe {tiefe} selbst unterscheidet sie die Züge nicht.")
+        return "warning", f"Sie hat keine Meinung: Alle {n} Züge haben bei Tiefe {tiefe} denselben Wert ({wert_text(wert)}). {wahl}"
     if k > 1:
         return "info", (f"{k} von {n} Zügen sind für sie gleich gut ({wert_text(wert)} bei Tiefe {tiefe}), darunter {liste}. "
                         "Zwischen ihnen entscheidet nur die Reihenfolge.")

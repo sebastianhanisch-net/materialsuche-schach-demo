@@ -203,7 +203,7 @@ st.markdown("---")
 
 st.subheader("🔬 Experiment: Wie oft weiß die Materialsuche, was sie will?")
 gleich = E.lade("gleichstand.json")
-st.caption(f"{gleich[0]['stellungen']} Stellungen nach je sechs zufälligen, ungefähr ausgeglichenen Eröffnungszügen; vorab gerechnet (tools/messen.py).")
+st.caption(f"{gleich[0]['stellungen']} Stellungen nach je sechs zufälligen Halbzügen, ungefähr ausgeglichen; vorab gerechnet (tools/messen.py).")
 st.dataframe(
     [{"Tiefe": z["tiefe"], "Gleich gut (Median)": str(z["median_gleich"]).replace(".0", "").replace(".", ","), "Alle gleich": z["alle_gleich"],
       "10 und mehr": z["mindestens_zehn"], "Nur einer": z["eindeutig"], "Zugwechsel": "–" if z["wechsel"] is None else str(z["wechsel"])}
@@ -257,7 +257,7 @@ ein Matt erst, wenn sie einen Halbzug über das Matt hinaus sieht.
 **Alpha-Beta** rechnet denselben Wert, bricht aber ab, sobald ein Zug mindestens $\beta$ erreicht, den Wert, den der Gegner anderswo schon sicher hat.
 
 **Literatur.** C. Shannon, *Programming a Computer for Playing Chess*, 1950: Minimax mit Materialzählung (Dame 9, Turm 5, Läufer und Springer 3,
-Bauer 1), dazu Zuschläge für Bauernstruktur und Beweglichkeit. Stockfish bewertet heute nur noch mit einem neuronalen Netz; feste Figurenwerte nutzt
+Bauer 1), dazu Abzüge für Bauernschwächen und ein Zuschlag für Beweglichkeit. Stockfish bewertet heute nur noch mit einem neuronalen Netz; feste Figurenwerte nutzt
 es noch zum Sortieren, Beschneiden und Skalieren der Netzausgabe
 ([evaluate.cpp](https://github.com/official-stockfish/Stockfish/blob/bdd7e18ed883af61cb429931b0ee4e4a908ec05c/src/evaluate.cpp),
 [movepick.cpp](https://github.com/official-stockfish/Stockfish/blob/bdd7e18ed883af61cb429931b0ee4e4a908ec05c/src/movepick.cpp),

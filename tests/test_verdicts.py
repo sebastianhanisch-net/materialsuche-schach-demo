@@ -10,6 +10,8 @@ def _zuege(*werte):
 def test_alle_zuege_gleich():
     art, text = E.verdikt(_zuege(0, 0, 0), 4, ["a", "b", "c"])
     assert art == "warning" and "Alle 3 Züge" in text
+    assert "der beste aus Tiefe 3" in text
+    assert "der erste erzeugte" in E.verdikt(_zuege(0, 0, 0), 1, ["a", "b", "c"])[1]
 
 
 def test_mehrere_gleich_gute():

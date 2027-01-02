@@ -7,8 +7,8 @@ kleine Engine Stück für Stück auf. Hier geht es um eine sehr einfache Art zu 
 
 ## Warum dieses Problem
 
-Schon Figurenzählen mit ein paar Halbzügen Vorausschau findet kurze Gabeln und Matts innerhalb der Suchtiefe. Dieselbe Engine weiß in ruhigen
-Stellungen aber oft nicht, was sie tun soll. **Kernfrage:** Wie spielt eine Engine, die nur Material zählt?
+Schon Figurenzählen mit ein paar Halbzügen Vorausschau findet kurze Gabeln und Matts, wenn die Tiefe dafür reicht; ein Matt braucht einen Halbzug
+mehr Tiefe, als es dauert. Dieselbe Engine weiß in ruhigen Stellungen aber oft nicht, was sie tun soll. **Kernfrage:** Wie spielt eine Engine, die nur Material zählt?
 
 ## Modell
 
@@ -25,7 +25,7 @@ Bauern). Gesucht wird mit **Negamax** bis zur Tiefe *d*; Matt zählt mehr als je
 
 ## Befunde (gemessen, keine Behauptungen)
 
-**Wie oft weiß die Materialsuche, was sie will?** 200 Stellungen nach je sechs zufälligen, ungefähr ausgeglichenen Eröffnungszügen
+**Wie oft weiß die Materialsuche, was sie will?** 200 Stellungen nach je sechs zufälligen Halbzügen, ungefähr ausgeglichen
 (`messung/eroeffnungen_200.txt`):
 
 | Tiefe | gleich gute Züge (Median) | alle Züge gleich | genau ein bester Zug | Zug wechselt gegenüber Tiefe davor |
